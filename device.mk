@@ -19,6 +19,9 @@ PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/audio/resourcemanager_waipio_mtp.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio/sku_cape/resourcemanager_waipio_mtp.xml \
     $(LOCAL_PATH)/audio/usecaseKvManager.xml:$(TARGET_COPY_OUT_VENDOR)/etc/usecaseKvManager.xml
 
+# MiuiCamera
+$(call inherit-product-if-exists, device/xiaomi/miuicamera-mondrian/device.mk)
+
 # Overlay
 PRODUCT_PACKAGES += \
     ApertureResMondrian \
